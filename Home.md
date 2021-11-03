@@ -24,7 +24,7 @@ Here you can find all the info related to your laptop, on the left side the are 
 ![](https://github.com/Greifent/afc-gui/blob/master/images/Infopc.png)
 
 ### About page
-This final window shows on the left info on the version of asus-fan-control, and clicking the button on the right it will bring up the wiki for asus-fan-control ~~and this page here(not yet implemented)~~.
+This final window shows on the left info on the version of asus-fan-control, and clicking the button on the right it will bring up the wiki for asus-fan-control and this page.
 
 ![](https://github.com/Greifent/afc-gui/blob/master/images/About.png)
 
