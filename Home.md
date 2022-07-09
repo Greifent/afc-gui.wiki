@@ -8,9 +8,8 @@ afc-gui is a graphic user interface for a program called [asus-fan-control](http
 ## Usage
 The window is composed by 4 sub-windows
 ### Preset window
-This window allow the user to select a preset for the fan of the computer, 100%, 75%, 50%, 25%, 0%. To avoid damaging the computer, regardless of the preset, if the temperature goes above a certain temperature the fan will automatically rump up to 100%, that temperature is laptop-dependent, it is usually around 80°C or 176°F, [here you can see the temperatures for supported laptops](https://github.com/dominiksalvet/asus-fan-control/blob/master/src/data/models).
-In this window you can also see the temperature of you laptop, this temperature for now is updated only when a new preset is applied or when the app is launched (I'm working on having it update every second or so).
-
+This window allow the user to select a preset for the fan of the computer, 100%, 75%, 50%, 25%, 0%. To avoid damaging the computer, if the fan speed is set to 0% when the temperature goes above 85°C or 185°F the fan will automatically rump up to 100%, for the other presets, its laptop depended, its usually around 80°C or 176°F [here you can see the temperatures for supported laptops](https://github.com/dominiksalvet/asus-fan-control/blob/master/src/data/models).
+In this window you can also see the temperature of you laptop, this temperature is updated every 5 seconds, or when a new temperature is applied.
 ![](https://github.com/Greifent/afc-gui/blob/master/images/Preset.png)
 
 ### Main page
